@@ -31,8 +31,14 @@ PATHS = {
  'sitemap':'/site-pages',
 }
 NOINDEX = {'sitemap'}
-HOME_TITLE = {'en':'Saros: the learning operations platform for L&D teams'}
-HOME_DESC = {'en':'Saros is the learning operations platform for L&D: guided training intake, a project pipeline, AI content production and analytics tied to the KPI.'}
+HOME_TITLE = {'en':'Saros: the learning operations platform for L&D teams',
+              'pt':'Saros: a plataforma de operações de aprendizagem para equipes de T&D',
+              'es':'Saros: la plataforma de operaciones de aprendizaje para equipos de L&D',
+              'fr':'Saros : la plateforme d’opérations d’apprentissage pour les équipes de formation'}
+HOME_DESC = {'en':'Saros is the learning operations platform for L&D: guided training intake, a project pipeline, AI content production and analytics tied to the KPI.',
+             'pt':'O Saros é a plataforma de operações de aprendizagem para equipes de T&D: entrada guiada de solicitações de treinamento, pipeline de projetos, produção de conteúdo com IA e analytics ligado ao KPI.',
+             'es':'Saros es la plataforma de operaciones de aprendizaje para equipos de L&D: recepción guiada de solicitudes de formación, pipeline de proyectos, producción de contenidos con IA y analítica ligada al KPI.',
+             'fr':'Saros est la plateforme d’opérations d’apprentissage pour les équipes de formation : réception guidée des demandes de formation, pipeline de projets, production de contenu par l’IA et analytique liée au KPI.'}
 OG_IMG = {'blog-what-is-learning-operations':'/og/blog-what-is-learning-operations.png',
           'blog-training-intake-form-template-questions':'/og/blog-training-intake-form-template-questions.png',
           'blog-instructional-design-models':'/og/blog-instructional-design-models.png',
