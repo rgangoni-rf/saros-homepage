@@ -43,6 +43,9 @@ OG_IMG = {'blog-what-is-learning-operations':'/og/blog-what-is-learning-operatio
           'blog-training-intake-form-template-questions':'/og/blog-training-intake-form-template-questions.png',
           'blog-instructional-design-models':'/og/blog-instructional-design-models.png',
           'blog-measuring-training-impact':'/og/blog-measuring-training-impact.png'}
+# datas reais dos posts (content/blog/*.en.md, campo "date:")
+ART_DATE = {'blog-what-is-learning-operations':'2026-11-11', 'blog-training-intake-form-template-questions':'2026-11-16',
+            'blog-instructional-design-models':'2026-11-24', 'blog-measuring-training-impact':'2026-11-24'}
 
 ap = argparse.ArgumentParser(); ap.add_argument('src'); ap.add_argument('out')
 ap.add_argument('--lang', default='en'); ap.add_argument('--langs', default='en')
@@ -157,7 +160,9 @@ def head(pid, noindex=False, ttl=None):
         ld += [dict(ORG, **{'@context':'https://schema.org'}), {'@context':'https://schema.org','@type':'WebSite','name':'Saros','url':BASE+'/'}]
     if is_art:
         ld.append({'@context':'https://schema.org','@type':'Article','headline':t,'description':d,'image':img,'mainEntityOfPage':u,
-                   'author':{'@type':'Organization','name':'ReFrame Learning'},'publisher':ORG})
+                   'author':{'@type':'Organization','name':'The Saros team','url':BASE+'/about'},'publisher':ORG,
+                   **({'datePublished':ART_DATE[pid],'dateModified':ART_DATE[pid]} if pid in ART_DATE else {})})
+        if pid in ART_DATE: h.append(f'<meta property="article:published_time" content="{ART_DATE[pid]}">')
     fq = faq(pid)
     if fq and not noindex: ld.append({'@context':'https://schema.org','@type':'FAQPage','mainEntity':fq})
     for j in ld: h.append('<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False) + '</script>')
@@ -195,6 +200,43 @@ def stripped_source(keep):
         pos=b
     out.append(s[pos:]); return ''.join(out)
 
+# ---- shared assets: one CSS file + image files, cached by the browser across pages ----
+import hashlib, base64 as _b64
+ASSET_DIR = os.path.join(a.out, 'assets')
+EXT = {'png':'png','jpeg':'jpg','jpg':'jpg','webp':'webp','gif':'gif','svg+xml':'svg'}
+_written = {}
+def _save(data, ext):
+    h = hashlib.sha1(data).hexdigest()[:12]
+    name = f'{h}.{ext}'
+    if name not in _written:
+        os.makedirs(os.path.join(ASSET_DIR, 'img'), exist_ok=True)
+        open(os.path.join(ASSET_DIR, 'img', name), 'wb').write(data); _written[name] = 1
+    return '/assets/img/' + name
+DATA_RE = re.compile(r'data:image/(png|jpeg|jpg|webp|gif|svg\+xml);base64,([A-Za-z0-9+/=]+)')
+def _extract(txt):
+    def rep(m):
+        try: raw = _b64.b64decode(m.group(2))
+        except Exception: return m.group(0)
+        if len(raw) < 2048: return m.group(0)       # tiny icons stay inline
+        return _save(raw, EXT[m.group(1)])
+    return DATA_RE.sub(rep, txt)
+def externalize(doc):
+    scripts = []
+    def keep(m): scripts.append(m.group(0)); return f'\x00S{len(scripts)-1}\x00'
+    d = re.sub(r'<script\b.*?</script>', keep, doc, flags=re.S)
+    styles = re.findall(r'<style\b[^>]*>(.*?)</style>', d, flags=re.S)
+    d = re.sub(r'<style\b[^>]*>.*?</style>', '', d, flags=re.S)
+    css = _extract('\n'.join(styles))
+    data = css.encode('utf-8'); h = hashlib.sha1(data).hexdigest()[:10]
+    fn = f'site.{h}.css'
+    if fn not in _written:
+        os.makedirs(ASSET_DIR, exist_ok=True); open(os.path.join(ASSET_DIR, fn), 'wb').write(data); _written[fn] = 1
+    d = d.replace('</head>', f'<link rel="stylesheet" href="/assets/{fn}">\n</head>', 1)
+    # big inline images in the HTML (img src, inline style url) -> files
+    d = re.sub(r'(src=")(data:image/[^"]+)(")', lambda m: m.group(1) + _extract(m.group(2)) + m.group(3), d)
+    d = re.sub(r"url\((['\"]?)(data:image/[^)'\"]+)\1\)", lambda m: 'url(' + m.group(1) + _extract(m.group(2)) + m.group(1) + ')', d)
+    return re.sub(r'\x00S(\d+)\x00', lambda m: scripts[int(m.group(1))], d)
+
 def build(pid, noindex=False, ttl=None, start=None):
     start = start or pid
     body = stripped_source(start)
@@ -204,7 +246,7 @@ def build(pid, noindex=False, ttl=None, start=None):
     body = re.sub(r'(data-page="%s" data-title=")[^"]*"' % re.escape(start), lambda m: m.group(1) + H.escape(ttl or title(pid), quote=True) + '"', body)
     doc = (f'<!doctype html>\n<html lang="{LANG}" data-start="{start}">\n<head>\n{head(pid, noindex, ttl)}\n{REDIRECT_JS}\n</head>\n<body>\n'
            + unstash(body) + '\n</body>\n</html>\n')
-    return doc
+    return externalize(doc)
 
 root = os.path.join(a.out, '' if LANG == 'en' else LANG)
 os.makedirs(root, exist_ok=True)
