@@ -2,3 +2,13 @@
 /index.html     /               301
 /home           /               301
 /sitemap        /site-pages     301
+
+# Temporariamente ocultas a pedido (conteúdo preservado em src/index.template.html, não apagar)
+/security            /    302
+/integrations        /    302
+/pt/security         /pt/    302
+/pt/integrations     /pt/    302
+/es/security         /es/    302
+/es/integrations     /es/    302
+/fr/security         /fr/    302
+/fr/integrations     /fr/    302

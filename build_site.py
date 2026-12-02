@@ -30,7 +30,7 @@ PATHS = {
  'blog-measuring-training-impact':'/blog/measuring-training-impact',
  'sitemap':'/site-pages',
 }
-NOINDEX = {'sitemap'}
+NOINDEX = {'sitemap', 'security', 'integrations'}
 HOME_TITLE = {'en':'Saros: the learning operations platform for L&D teams',
               'pt':'Saros: a plataforma de operações de aprendizagem para equipes de T&D',
               'es':'Saros: la plataforma de operaciones de aprendizaje para equipos de L&D',
