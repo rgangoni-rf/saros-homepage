@@ -39,6 +39,20 @@ const LANGS = ['en', 'pt', 'es', 'fr'];
 const HTML_LANG = { en: 'en', pt: 'pt-BR', es: 'es-ES', fr: 'fr-CA' };
 const NATIVE = { en: 'English', pt: 'Português', es: 'Español', fr: 'Français' };
 const DEFAULT_LANG = 'en';
+// Vídeo da home: só em inglês por enquanto (pt/es/fr continuam com o placeholder "Coming soon").
+const HOME_VIDEO_URL = 'https://reframelearning.com/videos/2026.12.01__Saros_AR-EN.mp4';
+const HOME_VIDEO_PLACEHOLDER = `<div class="video-slot" id="videoSlot" data-cursor="Play" role="img" aria-label="Video placeholder">
+      <div class="vs-poster" aria-hidden="true">
+        <div class="vs-ring"><i></i></div>
+        <div class="vs-ring r2"><i></i></div>
+        <span class="vs-play"><svg width="22" height="26" viewBox="0 0 10 12"><path d="M0 0L10 6L0 12z" fill="#000"/></svg></span>
+        <span class="vs-tag">Video · 16:9</span>
+        <span class="vs-note">Coming soon</span>
+      </div>
+    </div>`;
+const HOME_VIDEO_EMBED = `<div class="video-slot" id="videoSlot">
+      <video src="${HOME_VIDEO_URL}" poster="/uploads/home-video-poster.png" controls playsinline preload="none" style="width:100%;height:100%;display:block;border-radius:inherit" aria-label="Saros product demo video"></video>
+    </div>`;
 
 // Textos que o build gera (artigos, listagem do blog). O resto do site (src/index.template.html)
 // continua em inglês até ser traduzido. Os nomes dos tópicos por idioma ficam em topics.
@@ -276,6 +290,11 @@ function renderPage(tpl, lang, posts, catalog, available) {
       a + inner.replace(/(<button[^>]*data-t="([^"]+)"[^>]*>)([^<]*)(<\/button>)/g, (mm, o, t, label, cl) => o + esc(t === 'all' ? T.all : T.topics[Number(t)] ?? label) + cl) + c);
     out = patchTools(out, lang);
     if (catalog) out = translateHtml(out, catalog);
+  }
+  if (lang === 'en') {
+    const placeholder = HOME_VIDEO_PLACEHOLDER.replace(/\n/g, '\r\n');
+    if (!out.includes(placeholder)) throw new Error('home video placeholder não encontrado em src/index.template.html (verifique quebras de linha / indentação)');
+    out = out.replace(placeholder, HOME_VIDEO_EMBED);
   }
   return switcher(out, lang, available);
 }

@@ -18,8 +18,18 @@ execFileSync(process.execPath, ['build.mjs'], { cwd: ROOT, stdio: 'inherit' });
 
 console.log('2/3 build_site.py por idioma');
 const python = process.platform === 'win32' ? 'python' : 'python3';
+function waitForFile(file, tries = 10, delayMs = 150) {
+  for (let i = 0; i < tries && !fs.existsSync(file); i++) {
+    execFileSync(process.execPath, ['-e', `setTimeout(()=>{},${delayMs})`]);
+  }
+  return fs.existsSync(file);
+}
+
 for (const lang of LANGS) {
   const src = lang === 'en' ? path.join(DIST, 'index.html') : path.join(DIST, lang, 'index.html');
+  // às vezes o Windows demora a "assentar" o arquivo recém-criado pelo build.mjs (antivírus/indexação);
+  // espera ele aparecer antes de chamar o python, em vez de falhar na primeira tentativa.
+  if (!waitForFile(src)) throw new Error(`arquivo não apareceu a tempo: ${src}`);
   const args = ['build_site.py', src, OUT, '--langs', LANGS.join(',')];
   if (lang !== 'en') args.push('--lang', lang);
   execFileSync(python, args, { cwd: ROOT, stdio: 'inherit' });
