@@ -292,7 +292,7 @@ function renderPage(tpl, lang, posts, catalog, available) {
     if (catalog) out = translateHtml(out, catalog);
   }
   if (lang === 'en') {
-    const placeholder = HOME_VIDEO_PLACEHOLDER.replace(/\n/g, '\r\n');
+    const placeholder = out.includes('\r\n') ? HOME_VIDEO_PLACEHOLDER.replace(/\n/g, '\r\n') : HOME_VIDEO_PLACEHOLDER;
     if (!out.includes(placeholder)) throw new Error('home video placeholder não encontrado em src/index.template.html (verifique quebras de linha / indentação)');
     out = out.replace(placeholder, HOME_VIDEO_EMBED);
   }
