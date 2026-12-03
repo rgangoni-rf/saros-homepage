@@ -262,8 +262,39 @@ button{font-family:inherit}
 /* ---------- UI ---------- */
 .ui{position:fixed;z-index:10;display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:rgba(20,20,19,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);transition:opacity .4s var(--ease),transform .4s var(--ease)}
 .ui.hide{opacity:0;pointer-events:none}
-#langs{top:18px;right:18px}
-#nav{bottom:18px;left:50%;transform:translateX(-50%)}
+#nav{bottom:18px;left:50%;transform:translateX(-50%);max-width:calc(100vw - 24px)}
+#nav .sep{width:1px;height:20px;background:rgba(255,255,255,.14);margin:0 2px;flex:none}
+#nav .langs{display:flex;gap:2px}
+#nav .langs button{min-width:38px;padding:0 8px;font-size:12px}
+#pg{display:flex;align-items:center;gap:4px;color:#c9d1de;font-size:13px;font-weight:600;letter-spacing:.08em;padding:0 4px;font-variant-numeric:tabular-nums}
+#pgi{width:38px;height:30px;border:1px solid rgba(255,255,255,.16);border-radius:8px;background:rgba(255,255,255,.06);color:#fff;font:inherit;text-align:center;padding:0;-moz-appearance:textfield}
+#pgi::-webkit-outer-spin-button,#pgi::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+#pgi:focus{outline:2px solid var(--orange);outline-offset:1px;background:rgba(255,255,255,.1)}
+#menu{position:fixed;z-index:12;bottom:78px;left:50%;transform:translateX(-50%) translateY(8px);width:min(460px,calc(100vw - 24px));max-height:min(70vh,620px);overflow:auto;padding:10px;border-radius:18px;background:rgba(20,20,19,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);opacity:0;pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease);font-family:var(--sans)}
+#menu.open{opacity:1;pointer-events:auto;transform:translateX(-50%)}
+#menu h4{margin:6px 10px 8px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#8a8a8a}
+#menu ol{list-style:none;margin:0;padding:0}
+#menu .it{appearance:none;width:100%;display:flex;gap:14px;align-items:baseline;text-align:left;border:0;background:transparent;color:#c9d1de;font:inherit;font-size:14px;line-height:1.35;padding:9px 10px;border-radius:10px;cursor:pointer}
+#menu .it b{color:#8a8a8a;font-weight:600;font-size:12px;letter-spacing:.08em;font-variant-numeric:tabular-nums;flex:none}
+#menu .it:hover{background:rgba(255,255,255,.07);color:#fff}
+#menu .it[aria-current="true"]{color:#fff}
+#menu .it[aria-current="true"] b{color:var(--orange)}
+#menu hr{border:0;border-top:1px solid rgba(255,255,255,.1);margin:8px 4px}
+#menu .dl{appearance:none;width:100%;display:flex;gap:10px;align-items:center;border:0;border-radius:10px;background:var(--orange);color:#000;font:inherit;font-size:14px;font-weight:700;padding:11px 12px;cursor:pointer}
+#menu .dl:hover{background:#ff7a2e}
+#menu .dl svg{width:16px;height:16px}
+#pgt{white-space:nowrap}
+@media (max-width:640px){#nav{gap:2px;padding:4px}#fs,#fs+.sep,#nav .sep:last-of-type{display:none!important}#nav button{min-width:30px;height:34px;padding:0 4px}#nav .langs button{min-width:26px;padding:0 3px;font-size:11px}#pgi{width:32px}#pg{font-size:12px;padding:0 2px}}
+@media print{
+  @page{size:1920px 1080px;margin:0}
+  html,body{height:auto!important;overflow:visible!important;background:#000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #viewport{position:static!important}
+  .stage{position:static!important;transform:none!important;width:1920px!important;height:auto!important;overflow:visible!important}
+  .slide{position:relative!important;width:1920px;height:1080px;opacity:1!important;visibility:visible!important;transition:none!important;break-after:page;page-break-after:always}
+  .slide:last-child{break-after:auto;page-break-after:auto}
+  .ui,#menu,#bar{display:none!important}
+}
+html.printing .slide,html.printing .slide *,html.printing .slide *::before,html.printing .slide *::after{animation-delay:-60s!important;transition:none!important}
 #nav.hide{transform:translateX(-50%) translateY(10px)}
 .ui button{appearance:none;border:0;background:transparent;color:#c9d1de;font-size:13px;font-weight:600;letter-spacing:.08em;min-width:44px;height:36px;padding:0 12px;border-radius:999px;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .ui button:hover{color:#fff;background:rgba(255,255,255,.08)}
@@ -613,24 +644,34 @@ button{font-family:inherit}
 </div>
 
 <div id="bar"></div>
-<div class="ui" id="langs" role="group" aria-label="Idioma">
-  <button type="button" data-lang="pt" aria-pressed="true">PT</button>
-  <button type="button" data-lang="en" aria-pressed="false">EN</button>
-  <button type="button" data-lang="es" aria-pressed="false">ES</button>
-  <button type="button" data-lang="fr" aria-pressed="false" title="Français (Canada)">FR</button>
+<div id="menu" role="dialog" aria-modal="false" aria-labelledby="menu-h">
+  <h4 id="menu-h">Índice</h4>
+  <ol id="toc"></ol>
+  <hr>
+  <button type="button" class="dl" id="dl"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M4.5 6.8L8 10.3l3.5-3.5M2.5 13.5h11"/></svg><span>Baixar PDF</span></button>
 </div>
 <div class="ui" id="nav">
+  <button type="button" id="home" aria-label="Início"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 7.5L8 3l5.5 4.5M4 6.5V13h8V6.5"/></svg></button>
   <button type="button" id="prev" aria-label="Anterior"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3L5 8l5 5"/></svg></button>
-  <span id="count" aria-live="polite">01 / 10</span>
+  <label id="pg"><input id="pgi" type="number" inputmode="numeric" min="1" value="1" aria-label="Ir para o slide"><span id="pgt">/ 10</span></label>
   <button type="button" id="next" aria-label="Próximo"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l5 5-5 5"/></svg></button>
+  <span class="sep"></span>
+  <div class="langs" id="langs" role="group" aria-label="Idioma">
+    <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    <button type="button" data-lang="fr" aria-pressed="false" title="Français (Canada)">FR</button>
+  </div>
+  <span class="sep"></span>
   <button type="button" id="fs" aria-label="Tela cheia"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6V2h4M14 6V2h-4M2 10v4h4M14 10v4h-4"/></svg></button>
+  <button type="button" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4h11M2.5 8h11M2.5 12h11"/></svg></button>
 </div>
 
 <script>
 const LEGAL='© 2026 ReFrame Learning, LLC. All rights reserved. Saros™ is a trademark of ReFrame Learning, LLC.';
 const T={
 pt:{
- _lang:'pt-BR',_ui:['Idioma','Anterior','Próximo','Tela cheia'],legal:LEGAL,cur:'US$',cur2:'',pct:'%',
+ _lang:'pt-BR',_ui:['Idioma','Anterior','Próximo','Tela cheia','Início','Menu','Índice','Baixar PDF','Ir para o slide'],legal:LEGAL,cur:'US$',cur2:'',pct:'%',
  sec1:'01 — O problema',sec2:'02 — Predição',sec3:'03 — Mensuração',sec4:'04 — A plataforma',sec5:'05 — Implantação',sec6:'06 — Quem faz',sec7:'07 — Próximo passo',
  c_kicker:'eles não adivinharam. eles prestaram atenção.',
  c_h1:'Todo pedido de treinamento é um sinal.<br><span class="hl">Saros</span> é a plataforma de operações de T&amp;D que <span class="hl">descobre, entende o padrão e recomenda o aprendizado de melhor desempenho.</span>',
@@ -676,7 +717,7 @@ pt:{
  d_tag:'Toda mudança em uma empresa passa primeiro pelo T&amp;D.'
 },
 en:{
- _lang:'en',_ui:['Language','Previous','Next','Full screen'],legal:LEGAL,cur:'$',cur2:'',pct:'%',
+ _lang:'en',_ui:['Language','Previous','Next','Full screen','Home','Menu','Contents','Download PDF','Go to slide'],legal:LEGAL,cur:'$',cur2:'',pct:'%',
  sec1:'01 — The problem',sec2:'02 — Prediction',sec3:'03 — Measurement',sec4:'04 — The platform',sec5:'05 — Implementation',sec6:'06 — Who builds it',sec7:'07 — Next step',
  c_kicker:'they didn’t guess. they paid attention.',
  c_h1:'Every training request is a signal.<br><span class="hl">Saros</span> is the learning operations platform that <span class="hl">discovers, understands the pattern and recommends the best-performing learning.</span>',
@@ -722,7 +763,7 @@ en:{
  d_tag:'Every change in a company passes through L&amp;D first.'
 },
 es:{
- _lang:'es',_ui:['Idioma','Anterior','Siguiente','Pantalla completa'],legal:LEGAL,cur:'US$',cur2:'',pct:'%',
+ _lang:'es',_ui:['Idioma','Anterior','Siguiente','Pantalla completa','Inicio','Menú','Índice','Descargar PDF','Ir a la diapositiva'],legal:LEGAL,cur:'US$',cur2:'',pct:'%',
  sec1:'01 — El problema',sec2:'02 — Predicción',sec3:'03 — Medición',sec4:'04 — La plataforma',sec5:'05 — Implementación',sec6:'06 — Quién lo hace',sec7:'07 — Próximo paso',
  c_kicker:'no adivinaron. prestaron atención.',
  c_h1:'Cada solicitud de capacitación es una señal.<br><span class="hl">Saros</span> es la plataforma de operaciones de aprendizaje que <span class="hl">descubre, entiende el patrón y recomienda el aprendizaje de mejor desempeño.</span>',
@@ -768,7 +809,7 @@ es:{
  d_tag:'Todo cambio en una empresa pasa primero por T&amp;D.'
 },
 fr:{
- _lang:'fr-CA',_ui:['Langue','Précédent','Suivant','Plein écran'],legal:LEGAL,cur:'',cur2:'$ US',pct:' %',
+ _lang:'fr-CA',_ui:['Langue','Précédent','Suivant','Plein écran','Accueil','Menu','Sommaire','Télécharger le PDF','Aller à la diapositive'],legal:LEGAL,cur:'',cur2:'$ US',pct:' %',
  sec1:'01 — Le problème',sec2:'02 — Prédiction',sec3:'03 — Mesure',sec4:'04 — La plateforme',sec5:'05 — Implantation',sec6:'06 — Qui la conçoit',sec7:'07 — Prochaine étape',
  c_kicker:'ils n’ont pas deviné. ils ont été attentifs.',
  c_h1:'Chaque demande de formation est un signal.<br><span class="hl">Saros</span> est la plateforme d’opérations de formation qui <span class="hl">découvre, comprend la tendance et recommande la formation la plus performante.</span>',
@@ -862,7 +903,11 @@ function render(){
   $('#phases').innerHTML=D.i_ph.map(([d,t,xs],i)=>`<div class="card${i===2?' hot':''}" data-a="dash" style="--d:${(.6+i*.85).toFixed(2)}s"><p class="n">${d}</p><h3>${t}</h3><ul>${xs.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
   $$('[data-money]').forEach(el=>{const v=fmt(+el.dataset.money,lang); el.textContent=lang==='fr'? v+' $ US' : (lang==='en'?'$':'US$ ')+v;});
   $$('[data-count]').forEach(el=>{el.textContent=fmt(+el.dataset.count,lang);});
-  const [lg,pv,nx,fs]=D._ui; $('#langs').setAttribute('aria-label',lg); $('#prev').setAttribute('aria-label',pv); $('#next').setAttribute('aria-label',nx); $('#fs').setAttribute('aria-label',fs);
+  const [lg,pv,nx,fs,hm,mn,ix,dl,gt]=D._ui; $('#langs').setAttribute('aria-label',lg); $('#prev').setAttribute('aria-label',pv); $('#next').setAttribute('aria-label',nx); $('#fs').setAttribute('aria-label',fs);
+  $('#home').setAttribute('aria-label',hm); $('#burger').setAttribute('aria-label',mn); $('#menu-h').textContent=ix; $('#dl span').textContent=dl; $('#pgi').setAttribute('aria-label',gt);
+  const tmp=document.createElement('div');
+  $('#toc').innerHTML=slides.map((s,i)=>{const hd=s.querySelector('h1[data-i],h2[data-i]'); tmp.innerHTML=hd?hd.innerHTML.split('<br')[0]:''; return `<li><button type="button" class="it" data-go="${i}"><b>${String(i+1).padStart(2,'0')}</b><span>${tmp.textContent.trim()}</span></button></li>`;}).join('');
+  $$('#toc .it').forEach(b=>{b.onclick=()=>{go(+b.dataset.go); toggleMenu(false);}; b.setAttribute('aria-current',+b.dataset.go===cur);});
   $$('#langs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
 }
 function countUp(slide){
@@ -877,7 +922,9 @@ function go(n,replay){
   slides.forEach((s,i)=>{if(i!==n){s.classList.remove('on','in');}});
   const s=slides[n]; s.classList.remove('in'); s.classList.add('on'); void s.offsetWidth; s.classList.add('in');
   cur=n; countUp(s);
-  $('#count').textContent=String(n+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
+  if(document.activeElement!==$('#pgi')) $('#pgi').value=n+1;
+  $('#pgt').textContent='/ '+slides.length; $('#pgi').max=slides.length;
+  $$('#toc .it').forEach(b=>b.setAttribute('aria-current',+b.dataset.go===n));
   $('#bar').style.width=((n+1)/slides.length*100)+'%';
   if(location.hash!=='#s'+(n+1)) history.replaceState(null,'','#s'+(n+1));
 }
@@ -887,21 +934,35 @@ const stage=$('#stage');
 function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080); stage.style.transform=`translate(-50%,-50%) scale(${s})`;}
 addEventListener('resize',fit); fit();
 
-$('#prev').onclick=()=>go(cur-1); $('#next').onclick=()=>go(cur+1);
+$('#prev').onclick=()=>go(cur-1); $('#next').onclick=()=>go(cur+1); $('#home').onclick=()=>go(0);
+const pgi=$('#pgi');
+const jump=()=>{const v=parseInt(pgi.value,10); if(v>=1&&v<=slides.length) go(v-1); pgi.value=cur+1;};
+pgi.addEventListener('keydown',e=>{e.stopPropagation(); if(e.key==='Enter'){jump(); pgi.blur();} else if(e.key==='Escape'){pgi.value=cur+1; pgi.blur();}});
+pgi.addEventListener('change',jump); pgi.addEventListener('focus',()=>pgi.select());
+function toggleMenu(open){ const m=$('#menu'); open = open==null ? !m.classList.contains('open') : open; m.classList.toggle('open',open); $('#burger').setAttribute('aria-expanded',open); $('#burger').setAttribute('aria-pressed',open); if(open) wake(); }
+$('#burger').onclick=e=>{e.stopPropagation(); toggleMenu();};
+document.addEventListener('click',e=>{ if(!e.target.closest('#menu,#burger')) toggleMenu(false); });
+function prepPrint(){ document.documentElement.classList.add('printing'); slides.forEach(s=>s.classList.add('on','in')); $$('[data-count]').forEach(el=>{el.textContent=fmt(+el.dataset.count,lang);}); }
+function endPrint(){ document.documentElement.classList.remove('printing'); go(cur,true); }
+addEventListener('beforeprint',prepPrint); addEventListener('afterprint',endPrint);
+$('#dl').onclick=()=>{ toggleMenu(false); prepPrint(); setTimeout(()=>window.print(),120); };
 $$('#langs button').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
 $('#fs').onclick=()=>{try{ if(document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(()=>{});}catch(e){}};
 addEventListener('keydown',e=>{
+  if(e.target.closest&&e.target.closest('input')) return;
+  if(e.key==='Escape'){toggleMenu(false); return;}
+  if(e.key==='m'||e.key==='M'){toggleMenu(); return;}
   if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(cur+1);}
   else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(cur-1);}
   else if(e.key==='Home') go(0); else if(e.key==='End') go(slides.length-1);
   else if(e.key==='f'||e.key==='F') $('#fs').click();
   else if(e.key==='l'||e.key==='L'){const ls=['pt','en','es','fr']; setLang(ls[(ls.indexOf(lang)+1)%4]);}
 });
-$('#viewport').addEventListener('click',e=>{ if(e.target.closest('a,button')) return; const x=e.clientX/innerWidth; go(x<.3?cur-1:cur+1); });
+$('#viewport').addEventListener('click',e=>{ if(e.target.closest('a,button')) return; if($('#menu').classList.contains('open')) return; const x=e.clientX/innerWidth; go(x<.3?cur-1:cur+1); });
 let tx=null; addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
 addEventListener('touchend',e=>{if(tx==null)return; const dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>50) go(dx<0?cur+1:cur-1); tx=null;});
 addEventListener('hashchange',()=>{const m=location.hash.match(/^#s(\d+)$/); if(m) go(+m[1]-1);});
-let idle; const uis=$$('.ui'); const wake=()=>{uis.forEach(u=>u.classList.remove('hide')); clearTimeout(idle); idle=setTimeout(()=>uis.forEach(u=>u.classList.add('hide')),2600);};
+let idle; const uis=$$('.ui'); const wake=()=>{uis.forEach(u=>u.classList.remove('hide')); clearTimeout(idle); idle=setTimeout(()=>{ if($('#menu').classList.contains('open')||document.activeElement===$('#pgi')) return wake(); uis.forEach(u=>u.classList.add('hide')); },2600);};
 addEventListener('mousemove',wake); addEventListener('keydown',wake); wake();
 
 try{const l=localStorage.getItem('saros-deck-lang'); if(T[l]) lang=l;}catch(e){}
