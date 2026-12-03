@@ -4,8 +4,8 @@
 /sitemap        /site-pages     301
 
 # Atalhos usados nos vídeos
-/intake         /templates/training-intake-form  302
-/check          /health-check   302
+/intake         /templates/training-intake-form?utm_source=video&utm_medium=social&utm_campaign=saros-launch&utm_content=video-02  302
+/check          /health-check?utm_source=video&utm_medium=social&utm_campaign=saros-launch&utm_content=video-01  302
 
 # Temporariamente ocultas a pedido (conteúdo preservado em src/index.template.html, não apagar)
 /security            /    302
