@@ -3,6 +3,10 @@
 /home           /               301
 /sitemap        /site-pages     301
 
+# Atalhos usados nos vídeos
+/intake         /templates/training-intake-form  302
+/check          /health-check   302
+
 # Temporariamente ocultas a pedido (conteúdo preservado em src/index.template.html, não apagar)
 /security            /    302
 /integrations        /    302
