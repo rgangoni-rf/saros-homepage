@@ -2,7 +2,7 @@
 title: Cómo calcular cuánto cuesta realmente tu operación de L&D
 date: 2026-12-14
 topic: Measuring training impact
-summary: Tu presupuesto de L&D muestra lo que compraste, no lo que cuesta sacar el trabajo adelante. Un método sencillo, con un ejemplo práctico, para ponerle cifra a tu operación de L&D.
+summary: Tu presupuesto muestra lo que compraste, no cuánto cuesta tu operación de L&D.
 kind: Article
 read_time: 6
 author: The Saros team

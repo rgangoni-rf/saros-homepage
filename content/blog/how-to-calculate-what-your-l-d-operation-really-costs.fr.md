@@ -2,7 +2,7 @@
 title: Comment calculer le coût réel de votre activité L&D
 date: 2026-12-14
 topic: Measuring training impact
-summary: Votre budget L&D montre ce que vous avez acheté, pas ce que coûte le travail. Une méthode simple, avec un exemple chiffré, pour calculer le coût réel de votre activité L&D.
+summary: Votre budget montre ce que vous avez acheté, pas ce que coûte votre activité L&D.
 kind: Article
 read_time: 6
 author: The Saros team

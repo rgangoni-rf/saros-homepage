@@ -2,7 +2,7 @@
 title: How to calculate what your L&D operation really costs
 date: 2026-12-14
 topic: Measuring training impact
-summary: Your L&D budget shows what you bought, not what it costs to run the work. A simple method, with a worked example, to put a number on your L&D operation.
+summary: Your budget shows what you bought, not what your L&D operation really costs.
 kind: Article
 read_time: 6
 author: The Saros team

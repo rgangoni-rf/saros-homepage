@@ -2,7 +2,7 @@
 title: Como calcular quanto sua operação de T&D realmente custa
 date: 2026-12-14
 topic: Measuring training impact
-summary: Seu orçamento de T&D mostra o que você comprou, não quanto custa fazer o trabalho acontecer. Um método simples, com exemplo prático, para colocar um número na sua operação de T&D.
+summary: Seu orçamento mostra o que você comprou, não quanto custa sua operação de T&D.
 kind: Article
 read_time: 6
 author: The Saros team
