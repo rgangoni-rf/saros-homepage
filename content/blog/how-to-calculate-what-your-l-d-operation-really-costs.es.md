@@ -81,4 +81,4 @@ Luego vuelve a calcular el próximo trimestre. Un costo que mides una vez es una
 
 **¿Con qué frecuencia conviene calcularlo?** Una vez por trimestre es suficiente. El primer cálculo te da una línea de base; los siguientes muestran si los cambios en tu forma de trabajar están dando resultado.
 
-¿Quieres hacer las cuentas para tu equipo? Prueba la [calculadora gratuita de costo de coordinación](https://sarosops.com/tools/coordination-cost-calculator#calculator): tres respuestas, alrededor de un minuto. Para ver qué parte de tu operación impulsa el costo, haz el [L&D Operating Health Check](https://sarosops.com/health-check) (unos siete minutos).
+¿Quieres hacer las cuentas para tu equipo? Prueba la [calculadora gratuita de costo de coordinación](https://sarosops.com/es/tools/coordination-cost-calculator): tres respuestas, alrededor de un minuto. Para ver qué parte de tu operación impulsa el costo, haz el [L&D Operating Health Check](https://sarosops.com/es/health-check) (unos siete minutos).

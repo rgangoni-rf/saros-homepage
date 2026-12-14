@@ -78,4 +78,4 @@ Then calculate again next quarter. A cost you measure once is a curiosity. A cos
 
 **How often should we calculate this?** Once a quarter is enough. The first calculation gives you a baseline; the next ones show whether changes in how you work are paying off.
 
-Want to run the numbers for your own team? Try the [free coordination cost calculator](https://sarosops.com/tools/coordination-cost-calculator%23calculator): three answers, about a minute. To see which part of your operation drives the cost, take the [L&D Operating Health Check](https://sarosops.com/health-check) (about seven minutes).
+Want to run the numbers for your own team? Try the [free coordination cost calculator](https://sarosops.com/tools/coordination-cost-calculator): three answers, about a minute. To see which part of your operation drives the cost, take the [L&D Operating Health Check](https://sarosops.com/health-check) (about seven minutes).

@@ -81,4 +81,4 @@ Puis refaites le calcul le trimestre suivant. Un coût mesuré une fois est une 
 
 **À quelle fréquence faire ce calcul ?** Une fois par trimestre suffit. Le premier calcul vous donne une base de référence ; les suivants montrent si les changements dans votre façon de travailler portent leurs fruits.
 
-Envie de faire le calcul pour votre équipe ? Essayez le [calculateur gratuit du coût de coordination](https://sarosops.com/tools/coordination-cost-calculator#calculator) : trois réponses, environ une minute. Pour voir quelle partie de votre activité génère ce coût, faites le [L&D Operating Health Check](https://sarosops.com/health-check) (environ sept minutes).
+Envie de faire le calcul pour votre équipe ? Essayez le [calculateur gratuit du coût de coordination](https://sarosops.com/fr/tools/coordination-cost-calculator) : trois réponses, environ une minute. Pour voir quelle partie de votre activité génère ce coût, faites le [L&D Operating Health Check](https://sarosops.com/fr/health-check) (environ sept minutes).
