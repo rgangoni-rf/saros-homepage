@@ -1,4 +1,4 @@
-# Guia de tradução do site Saros (EN → ES-ES e FR-CA)
+# Guia de tradução do site Saros (EN → ES América Latina e FR-CA)
 
 Saros é uma plataforma de **learning operations** para equipes de L&D (aprendizagem e desenvolvimento) de empresas.
 Público: líderes de L&D, RH, finanças. Tom: claro, direto, profissional, sem jargão vazio nem exagero de marketing.
@@ -19,21 +19,21 @@ Traduza para soar **escrito por um falante nativo**, não como tradução litera
 - Respeite o tamanho: rótulos de botão, menu e abas devem ficar curtos (aproximadamente o tamanho do original).
 
 ## Nunca traduzir
-Saros · FLUX · ReFrame Learning · Intake Express · LMS · LXP · HRIS · SSO · SAML · SCIM · KPI · ROI · L&D · AI quando for sigla de produto (veja glossário) ·
+Saros · FLUX · ReFrame Learning · Intake Express · LMS · LXP · HRIS · SSO · SAML · SCIM · KPI · ROI · L&D (exceto em ES, que usa «capacitación») · AI quando for sigla de produto (veja glossário) ·
 nomes de ferramentas de terceiros (Slack, Teams, Workday, SAP, HubSpot, Salesforce, Zoom etc.) · fontes e relatórios citados (ATD, TalentLMS, Training Magazine…).
 
 ## Glossário comum (use sempre os mesmos termos)
-| Inglês | ES-ES | FR-CA |
+| Inglês | ES (América Latina) | FR-CA |
 |---|---|---|
-| learning operations | operaciones de aprendizaje | opérations d’apprentissage |
-| L&D | L&D | L&D |
-| training (corporativo) | formación | formation |
-| training request | solicitud de formación | demande de formation |
-| training intake | recepción de solicitudes de formación | réception des demandes de formation |
+| learning operations | operaciones de capacitación | opérations d’apprentissage |
+| L&D | capacitación (equipo / área de capacitación) | L&D |
+| training (corporativo) | capacitación | formation |
+| training request | solicitud de capacitación | demande de formation |
+| training intake | recepción de solicitudes de capacitación | réception des demandes de formation |
 | intake form | formulario de solicitud | formulaire de demande |
 | project pipeline | pipeline de proyectos | pipeline de projets |
 | learner | persona participante / participante | apprenant, apprenante (usar « personnes apprenantes » ou « apprenants » no plural) |
-| role-based learning paths | itinerarios de aprendizaje por rol | parcours d’apprentissage par rôle |
+| role-based learning paths | rutas de aprendizaje por rol | parcours d’apprentissage par rôle |
 | stakeholders | partes interesadas | parties prenantes |
 | dashboard | panel | tableau de bord |
 | onboarding | incorporación | intégration |
@@ -42,7 +42,7 @@ nomes de ferramentas de terceiros (Slack, Teams, Workday, SAP, HubSpot, Salesfor
 | content production | producción de contenidos | production de contenu |
 | analytics | analítica | analytique |
 | pricing / plans | precios / planes | tarifs / forfaits |
-| book a demo | reserva una demo | réservez une démo |
+| book a demo | agenda una demo | réservez une démo |
 | work email | correo electrónico de trabajo | courriel professionnel |
 | email (genérico) | correo electrónico / correo | courriel |
 | sign in / log in | iniciar sesión | ouvrir une session |
@@ -50,11 +50,14 @@ nomes de ferramentas de terceiros (Slack, Teams, Workday, SAP, HubSpot, Salesfor
 | Free tools | Herramientas gratuitas | Outils gratuits |
 | Coming soon | Próximamente | Bientôt |
 
-## ES-ES (espanhol da Espanha)
-- Trate o leitor por **tú** (imperativo de tú: «reserva», «descubre», «prueba»). Plural informal, quando preciso: «vosotros». Evite «usted/ustedes».
-- Vocabulário ibérico: ordenador (não computadora), móvil (não celular), gestionar, vale, equipo; evite latino-americanismos.
-- Linguagem inclusiva sem formas com @ ou x: prefira coletivos e perífrases («el equipo de L&D», «las personas que lideran…»).
-- Números: separador decimal vírgula; milhares com ponto a partir de 5 dígitos (1760, 12.500); espaço antes de %: «12 %». Moeda: o site usa dólares; mantenha o valor e o símbolo (ex.: «310 000 $» → pode ficar «310 k$»), sem converter.
+## ES (espanhol da América Latina, es-419)
+Decisão de 15/12/2026: o site em espanhol é para o público de capacitação da América Latina e hispânico dos EUA, não da Espanha.
+- Trate o leitor por **tú** (imperativo de tú: «agenda», «descubre», «prueba»). Plural: «ustedes» (nunca «vosotros»). Evite «usted».
+- **L&D → capacitación**: «equipo de capacitación», «área de capacitación», «operaciones de capacitación». Como sujeito, use «el área de capacitación» ou «Capacitación» (nome da área). Não use «L&D» nem «formación» no texto em espanhol (exceto em nomes de fontes, como «TalentLMS 2026 L&D Benchmark Report»).
+- Vocabulário latino-americano: capacitación (não formación), capacitar / personas capacitadas (não formar / formadas), reporte (não informe), costo (não coste), video (não vídeo), etapa (não fase), rutas de aprendizaje (não itinerarios), tablero (não cuadro de mando), celular (não móvil, quando é o aparelho), computadora (não ordenador), configuración (não ajustes, para «settings»), agendar (não reservar), cursos completados (não finalizaciones), «La competencia que nadie desarrolló».
+- Termos da área que ficam: solicitud, responsable, competencias, diseñadores instruccionales, KPI, LMS, pipeline, backlog.
+- Linguagem inclusiva sem formas com @ ou x: prefira coletivos e perífrases («el equipo de capacitación», «las personas que lideran…»).
+- Números: separador decimal vírgula; milhares com ponto a partir de 5 dígitos (1760, 12.500); **sem** espaço antes de %: «12%». Moeda: dólares, sem converter; nas ferramentas, «US$ 250 mil» / «US$ 1,2 M».
 - Aspas: « » ou “ ” (consistente). Título em caixa de frase (só a primeira palavra e nomes próprios em maiúscula).
 
 ## FR-CA (francês canadense, Québec)
@@ -66,7 +69,7 @@ nomes de ferramentas de terceiros (Slack, Teams, Workday, SAP, HubSpot, Salesfor
 - Títulos em caixa de frase.
 
 ## Qualidade
-- Frases curtas; verbos de ação nos botões («Reserva una demo», «Réservez une démo»).
+- Frases curtas; verbos de ação nos botões («Agenda una demo», «Réservez une démo»).
 - Não omita nem acrescente informação; números, prazos e nomes iguais.
 - Mantenha a mesma tradução para o mesmo termo em todo o arquivo e siga o glossário.
 - Em dúvida entre literal e natural, escolha o natural, desde que o sentido fique idêntico.

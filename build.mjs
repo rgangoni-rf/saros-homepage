@@ -35,8 +35,8 @@ const MENU_MAX = 4; // quantos posts aparecem nos menus (mais recentes)
 // dist/<idioma>/index.html, só se tiverem ao menos um post publicado naquele idioma.
 // Os códigos precisam ser iguais aos de i18n.locales em admin/config.yml.
 const LANGS = ['en', 'pt', 'es', 'fr'];
-// es = espanhol da Espanha (es-ES); fr = francês canadense (fr-CA). Pastas: /es/ e /fr/.
-const HTML_LANG = { en: 'en', pt: 'pt-BR', es: 'es-ES', fr: 'fr-CA' };
+// es = espanhol da América Latina (es-419); fr = francês canadense (fr-CA). Pastas: /es/ e /fr/.
+const HTML_LANG = { en: 'en', pt: 'pt-BR', es: 'es-419', fr: 'fr-CA' };
 const NATIVE = { en: 'English', pt: 'Português', es: 'Español', fr: 'Français' };
 const DEFAULT_LANG = 'en';
 // Vídeo da home: só em inglês por enquanto (pt/es/fr continuam com o placeholder "Coming soon").
@@ -62,7 +62,7 @@ const STR = {
   pt: { language: 'Idioma', chooseLanguage: 'Escolha um idioma', soonShort: 'em breve', kinds: { Guide: 'Guia', Article: 'Artigo', Checklist: 'Checklist', Template: 'Modelo', 'Case study': 'Estudo de caso' }, home: 'Início', blog: 'Blog', all: 'Todos', latest: 'Últimos artigos', onThisPage: 'Nesta página', share: 'Compartilhar', copyLink: 'Copiar link', faq: 'Perguntas frequentes', sources: 'Fontes', minRead: 'min de leitura', featured: 'Destaque · Artigo', readArticle: 'Ler o artigo', comingSoon: 'Em breve', inPrep: 'Novo artigo em preparação', soonText: 'Um e-mail por mês com os novos artigos e pesquisas.', getEmail: 'Receba por e-mail',
     topics: ['Operações de aprendizagem', 'Entrada e priorização de treinamentos', 'IA e produção de conteúdo', 'Modelos de design instrucional', 'Medindo o impacto do treinamento'] },
   es: { language: 'Idioma', chooseLanguage: 'Elige un idioma', soonShort: 'próximamente', kinds: { Guide: 'Guía', Article: 'Artículo', Checklist: 'Lista de verificación', Template: 'Plantilla', 'Case study': 'Caso de estudio' }, home: 'Inicio', blog: 'Blog', all: 'Todos', latest: 'Últimos artículos', onThisPage: 'En esta página', share: 'Compartir', copyLink: 'Copiar enlace', faq: 'Preguntas frecuentes', sources: 'Fuentes', minRead: 'min de lectura', featured: 'Destacado · Artículo', readArticle: 'Leer el artículo', comingSoon: 'Próximamente', inPrep: 'Nuevo artículo en preparación', soonText: 'Un correo al mes con los nuevos artículos e investigaciones.', getEmail: 'Recíbelo por correo',
-    topics: ['Operaciones de aprendizaje', 'Recepción y priorización de capacitaciones', 'IA y producción de contenidos', 'Modelos de diseño instruccional', 'Medición del impacto de la capacitación'] },
+    topics: ['Operaciones de capacitación', 'Recepción y priorización de capacitaciones', 'IA y producción de contenidos', 'Modelos de diseño instruccional', 'Medición del impacto de la capacitación'] },
   fr: { language: 'Langue', chooseLanguage: 'Choisir une langue', soonShort: 'bientôt', kinds: { Guide: 'Guide', Article: 'Article', Checklist: 'Checklist', Template: 'Modèle', 'Case study': 'Étude de cas' }, home: 'Accueil', blog: 'Blog', all: 'Tous', latest: 'Derniers articles', onThisPage: 'Sur cette page', share: 'Partager', copyLink: 'Copier le lien', faq: 'Questions fréquentes', sources: 'Sources', minRead: 'min de lecture', featured: 'À la une · Article', readArticle: 'Lire l’article', comingSoon: 'Bientôt', inPrep: 'Nouvel article en préparation', soonText: 'Un courriel par mois avec les nouveaux articles et études.', getEmail: 'Recevez-le par courriel',
     topics: ['Opérations d’apprentissage', 'Réception et priorisation des formations', 'IA et production de contenu', 'Modèles de conception pédagogique', 'Mesurer l’impact de la formation'] },
 };
@@ -245,7 +245,7 @@ function switcher(out, lang, available) {
 // Ferramentas embutidas (iframes srcdoc): formatação de números, datas e moeda por idioma.
 // Os trechos são buscados na forma escapada em que estão no atributo srcdoc.
 const attrEsc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#x27;');
-const LOCALE = { pt: 'pt-BR', es: 'es-ES', fr: 'fr-CA' };
+const LOCALE = { pt: 'pt-BR', es: 'es-ES', fr: 'fr-CA' }; // es: formato numérico com vírgula decimal e ponto de milhar (comum na América Latina); idioma da página = es-419
 function patchTools(html, lang) {
   const loc = LOCALE[lang];
   if (!loc) return html;
@@ -254,11 +254,13 @@ function patchTools(html, lang) {
     if (!html.includes(f)) { console.warn(`aviso: trecho não encontrado nas ferramentas (${label}); a formatação em ${lang} pode ficar em estilo inglês.`); return; }
     html = html.split(f).join(attrEsc(to));
   };
-  // $1.2M / $250K  ->  ES/FR: 1,2 M$ / 250 k$ (espaço insécable); PT: US$ 1,2 mi / US$ 250 mil. Separadores do idioma.
+  // $1.2M / $250K  ->  FR: 1,2 M$ / 250 k$ (espaço insécable); PT: US$ 1,2 mi / US$ 250 mil; ES (América Latina): US$ 1.2 M / US$ 250 mil. Separadores do idioma.
   const mFmt = `(n / 1e6).toLocaleString('${loc}', {minimumFractionDigits: n >= 1e7 ? 0 : 1, maximumFractionDigits: n >= 1e7 ? 0 : 1})`;
   const money = lang === 'pt'
     ? `const money = n => n >= 1e6 ? 'US$\u00a0' + ${mFmt} + '\u00a0mi' : 'US$\u00a0' + fmt(n / 1000) + '\u00a0mil';`
-    : `const money = n => n >= 1e6 ? ${mFmt} + '\u00a0M$' : fmt(n / 1000) + '\u00a0k$';`;
+    : lang === 'es'
+      ? `const money = n => n >= 1e6 ? 'US$\u00a0' + ${mFmt} + '\u00a0M' : 'US$\u00a0' + fmt(n / 1000) + '\u00a0mil';`
+      : `const money = n => n >= 1e6 ? ${mFmt} + '\u00a0M$' : fmt(n / 1000) + '\u00a0k$';`;
   swap("const money = n => n >= 1e6 ? '$' + (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + 'M' : '$' + fmt(n / 1000) + 'K';", money, 'moeda da calculadora');
   html = html.split(attrEsc("'en-US'")).join(attrEsc(`'${loc}'`));
   html = html.split("'en-US'").join(`'${loc}'`); // contadores da página principal

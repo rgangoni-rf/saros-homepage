@@ -1,13 +1,13 @@
-# Tradução do site (PT-BR, ES-ES e FR-CA)
+# Tradução do site (PT-BR, ES América Latina e FR-CA)
 
 O site é escrito em inglês em `src/index.template.html`. O build gera uma versão por idioma:
-`dist/index.html` (EN), `dist/pt/` (português do Brasil, `pt-BR`), `dist/es/` (espanhol da Espanha, `es-ES`) e `dist/fr/` (francês canadense, `fr-CA`).
+`dist/index.html` (EN), `dist/pt/` (português do Brasil, `pt-BR`), `dist/es/` (espanhol da América Latina, `es-419`) e `dist/fr/` (francês canadense, `fr-CA`).
 
 - **Catálogos:** `i18n/pt.json`, `i18n/es.json` e `i18n/fr.json`. Chave = texto em inglês exatamente como está no HTML; valor = tradução.
   Textos sem entrada ficam em inglês. Pode editar os catálogos à mão para corrigir uma tradução.
 - **Como funciona:** `i18n/translate.mjs` troca só os textos (e atributos como `aria-label`) no HTML, sem tocar no resto.
   Também traduz os textos das ferramentas embutidas (Health Check, calculadora, formulários) e de strings dentro de JavaScript.
-- **Guia e glossário dos tradutores:** `i18n/GUIDE.md` (tú no ES-ES, vous no FR-CA, termos fixos, formatação de números).
+- **Guia e glossário dos tradutores:** `i18n/GUIDE.md` (tú e «capacitación» no ES, vous no FR-CA, termos fixos, formatação de números).
 - **Formatação de números e moeda** das ferramentas por idioma: `patchTools` em `build.mjs`.
 
 ## Mudou algum texto em inglês?
