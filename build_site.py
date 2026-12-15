@@ -47,6 +47,19 @@ OG_IMG = {'blog-what-is-learning-operations':'/og/blog-what-is-learning-operatio
 ART_DATE = {'blog-what-is-learning-operations':'2026-11-11', 'blog-training-intake-form-template-questions':'2026-11-16',
             'blog-instructional-design-models':'2026-11-24', 'blog-measuring-training-impact':'2026-11-24'}
 
+# Posts novos criados no CMS: registra sozinho cada content/blog/<slug>.en.md publicado (sem "draft: true"),
+# para não precisar editar este arquivo a cada post.
+_blog_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'content', 'blog')
+if os.path.isdir(_blog_dir):
+    for _f in sorted(os.listdir(_blog_dir)):
+        if not _f.endswith('.en.md'): continue
+        _slug = _f[:-len('.en.md')]
+        _fm = open(os.path.join(_blog_dir, _f), encoding='utf-8').read().split('---')[1]
+        if re.search(r'^draft:\s*true\s*$', _fm, re.M): continue
+        PATHS.setdefault('blog-' + _slug, '/blog/' + _slug)
+        _d = re.search(r'^date:\s*[\'"]?(\d{4}-\d{2}-\d{2})', _fm, re.M)
+        if _d: ART_DATE.setdefault('blog-' + _slug, _d.group(1))
+
 ap = argparse.ArgumentParser(); ap.add_argument('src'); ap.add_argument('out')
 ap.add_argument('--lang', default='en'); ap.add_argument('--langs', default='en')
 a = ap.parse_args()

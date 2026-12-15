@@ -12,8 +12,8 @@ backend:
 # e o post só vai ao ar quando alguém aprovar (Publicar).
 # publish_mode: editorial_workflow
 
-site_url: https://saros-homepage.rgangoni.workers.dev
-display_url: https://saros-homepage.rgangoni.workers.dev
+site_url: https://sarosops.com
+display_url: https://sarosops.com
 locale: pt
 media_folder: uploads/blog
 public_folder: /uploads/blog
