@@ -93,7 +93,7 @@ faq:
 
 <p>Dans Saros, chaque ébauche commence à l’intérieur d’un projet qui porte déjà le problème d’affaires, le public et le KPI provenant de la <a href="#templates-training-intake-form">réception des demandes</a>. Le concepteur choisit l’un des 12 modèles, l’IA propose la structure, et ce n’est qu’ensuite qu’elle rédige le contenu dans vos formats et à vos couleurs. Votre équipe révise, versionne et approuve chaque élément. <a href="#platform-content-production">Voir la production de contenu par l’IA →</a></p>
 
-<p>Le concept de gérer le L&amp;D comme une opération est nouveau pour vous ? Commencez par <a href="#blog-what-is-learning-operations">Qu’est-ce que les opérations d’apprentissage ?</a>, ou <a href="#demo">réservez une démo de 30 minutes</a> avec l’une de vos propres demandes.</p>
+<p>Le concept de gérer la formation comme une opération est nouveau pour vous ? Commencez par <a href="#blog-what-is-learning-operations">Qu’est-ce que les opérations de formation ?</a>, ou <a href="#demo">réservez une démo de 30 minutes</a> avec l’une de vos propres demandes.</p>
 
 <h2 id="idm-refs">Références</h2>
 

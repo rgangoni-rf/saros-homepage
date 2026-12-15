@@ -22,7 +22,7 @@ faq:
   - question: "Quelle devrait être la longueur d’un formulaire de demande de formation ?"
     answer: "Assez court pour qu’un gestionnaire occupé le remplisse en une dizaine de minutes. Neuf questions, c’est un bon plafond; pour les détails, prévoyez une conversation de suivi."
   - question: "Qui devrait remplir le formulaire de demande de formation ?"
-    answer: "La personne responsable du problème d’affaires, habituellement un gestionnaire ou une directrice ou un directeur de service, et non un adjoint qui transmet la demande. Le L&D peut aider, mais les réponses doivent venir du service."
+    answer: "La personne responsable du problème d’affaires, habituellement un gestionnaire ou une directrice ou un directeur de service, et non un adjoint qui transmet la demande. La formation peut aider, mais les réponses doivent venir du service."
   - question: "Comment prioriser les demandes de formation ?"
     answer: "Vérifiez d’abord si la formation est la bonne réponse, puis notez chaque demande selon l’effet, la taille du public, le risque, l’état de préparation et l’effort, avec des pondérations publiées. Le total indique s’il faut planifier tout de suite, ajouter au backlog ou proposer une solution de rechange."
   - question: "Quelle est la différence entre la réception des demandes de formation et une analyse des besoins de formation ?"
@@ -34,16 +34,16 @@ sources:
 
 <h2 id="ti-request">« On a besoin d’une formation »</h2>
 
-<p>Elle arrive à 16 h 52 un jeudi : « Bonjour, est-ce que le L&amp;D pourrait monter un atelier de gestion du temps pour mon équipe ? Idéalement avant la fin du mois. » Une seule ligne. Un format, une échéance et un émoji plein d’espoir.</p>
+<p>Elle arrive à 16 h 52 un jeudi : « Bonjour, est-ce que la formation pourrait monter un atelier de gestion du temps pour mon équipe ? Idéalement avant la fin du mois. » Une seule ligne. Un format, une échéance et un émoji plein d’espoir.</p>
 
 <p>Ce qu’elle ne dit pas, c’est tout ce dont vous avez besoin. Pourquoi maintenant ? Qu’est-ce qui ne va pas ? Combien de personnes ? Qu’est-ce qui serait différent si l’atelier fonctionnait ? La plupart des demandes de formation arrivent ainsi, comme une solution en quête de problème. Le moyen le plus rapide d’y remédier n’est pas un meilleur cours. C’est un meilleur ensemble de questions, posées avant que quiconque ouvre un outil de conception.</p>
 
 <p>Ce guide vous donne ces questions : neuf au total, plus une vérification rapide pour savoir si la formation est vraiment la bonne réponse, et une façon simple de décider de ce qui passe en premier.</p>
 <h2 id="ti-what">Qu’est-ce qu’un formulaire de demande de formation ?</h2>
 
-<p class="lo-def"><strong>Un formulaire de demande de formation est l’ensemble standard de questions auxquelles un secteur d’affaires répond avant que le L&amp;D entreprenne quoi que ce soit, afin que chaque demande arrive avec un problème, un public cible et un objectif mesurable.</strong></p>
+<p class="lo-def"><strong>Un formulaire de demande de formation est l’ensemble standard de questions auxquelles un secteur d’affaires répond avant que la formation entreprenne quoi que ce soit, afin que chaque demande arrive avec un problème, un public cible et un objectif mesurable.</strong></p>
 
-<p>C’est la porte d’entrée de votre <a href="#blog-what-is-learning-operations">opération d’apprentissage</a>. Sans lui, les demandes arrivent par courriel, par clavardage, dans les corridors et par des invitations au calendrier, chacune sous une forme différente. Avec lui, chaque demande devient comparable, et des demandes comparables peuvent être priorisées.</p>
+<p>C’est la porte d’entrée de votre <a href="#blog-what-is-learning-operations">opération de formation</a>. Sans lui, les demandes arrivent par courriel, par clavardage, dans les corridors et par des invitations au calendrier, chacune sous une forme différente. Avec lui, chaque demande devient comparable, et des demandes comparables peuvent être priorisées.</p>
 
 <p>La pression pour bien faire les choses est bien réelle. Dans le rapport 2026 State of the Industry de l’ATD, la priorisation de demandes multiples figure parmi les trois principaux défis pour 46 % des équipes de développement des talents, suivie de la croissance avec peu de ressources à 33 % (<a href="https://www.td.org/content/atd-blog/2026-state-of-the-industry-report-indicates-latest-td-trends" rel="noopener" target="_blank">ATD</a>). Une partie de cette charge est autoinfligée : quand une demande arrive incomplète, trois choses tournent mal.</p>
 
@@ -75,18 +75,18 @@ sources:
 <p>Une règle utile : si la personne qui fait la demande ne peut pas répondre aux questions 1, 7 et 8, la demande a besoin d’un court appel de découverte avant d’entrer dans la file. Ce n’est pas de la bureaucratie. Ce sont quinze minutes qui peuvent faire économiser quinze semaines.</p>
 <h2 id="ti-triage">La formation est-elle la bonne réponse ? Une liste de vérification de triage</h2>
 
-<p>La formation comble des lacunes de connaissances et de compétences. Si la cause est ailleurs, un cours ne fera pas bouger le KPI, aussi bon soit-il. Avant de noter une demande, le L&amp;D coche chaque énoncé qui est vrai :</p>
+<p>La formation comble des lacunes de connaissances et de compétences. Si la cause est ailleurs, un cours ne fera pas bouger le KPI, aussi bon soit-il. Avant de noter une demande, la formation coche chaque énoncé qui est vrai :</p>
 
 <ul class="pg-list"><li>Les gens ne savent pas comment faire la tâche (et pas seulement qu’ils ne la font pas).</li><li>Les outils, les systèmes et l’information dont ils ont besoin sont déjà en place.</li><li>Les attentes sont claires, et les gens reçoivent de la rétroaction sur leur rendement.</li><li>Les mesures incitatives et la charge de travail ne vont pas à l’encontre du nouveau comportement.</li><li>Les gestionnaires renforceront le comportement après la formation.</li><li>La personne qui fait la demande peut fournir les données du KPI avant et après.</li></ul>
 
 <div class="tbl"><table><thead><tr><th><strong>Cases cochées</strong></th><th><strong>Ce que cela signifie</strong></th></tr></thead><tbody><tr><td>5–6</td><td>La formation fait probablement partie de la réponse. Passez à la notation.</td></tr><tr><td>3–4</td><td>Poursuivez, et nommez dans le plan les actions qui ne relèvent pas de la formation.</td></tr><tr><td>0–2</td><td>Recommandez plutôt un changement de processus, un outil, un aide-mémoire ou une communication.</td></tr></tbody></table></div>
 
-<p>Dire « ce n’est pas un problème de formation » est l’une des choses les plus utiles que le L&amp;D puisse faire pour l’organisation, à condition d’expliquer pourquoi et de proposer ce qui fonctionnerait plutôt. Cela protège aussi le temps de votre équipe pour les demandes où la formation est réellement la bonne réponse.</p>
+<p>Dire « ce n’est pas un problème de formation » est l’une des choses les plus utiles que la formation puisse faire pour l’organisation, à condition d’expliquer pourquoi et de proposer ce qui fonctionnerait plutôt. Cela protège aussi le temps de votre équipe pour les demandes où la formation est réellement la bonne réponse.</p>
 <h2 id="ti-score">Comment noter et prioriser les demandes de formation</h2>
 
 <p>Une fois qu’une demande a franchi le triage, notez chaque critère de 1 (faible) à 5 (élevé) et multipliez-le par sa pondération.</p>
 
-<div class="tbl"><table><thead><tr><th><strong>Critère</strong></th><th><strong>À quoi ressemble un 5</strong></th><th><strong>Pondération</strong></th></tr></thead><tbody><tr><td>Effet sur les affaires</td><td>Lié à un objectif majeur de l’entreprise, avec un KPI mesurable</td><td>30 %</td></tr><tr><td>Taille du public</td><td>Une population nombreuse ou critique</td><td>20 %</td></tr><tr><td>Risque de ne pas agir</td><td>Conformité, sécurité ou revenus en jeu</td><td>20 %</td></tr><tr><td>État de préparation</td><td>Données de départ, un parrain et des experts en la matière disponibles dès maintenant</td><td>15 %</td></tr><tr><td>Effort (inversé)</td><td>Effort léger pour le L&amp;D : 5 = le plus léger</td><td>15 %</td></tr></tbody></table></div>
+<div class="tbl"><table><thead><tr><th><strong>Critère</strong></th><th><strong>À quoi ressemble un 5</strong></th><th><strong>Pondération</strong></th></tr></thead><tbody><tr><td>Effet sur les affaires</td><td>Lié à un objectif majeur de l’entreprise, avec un KPI mesurable</td><td>30 %</td></tr><tr><td>Taille du public</td><td>Une population nombreuse ou critique</td><td>20 %</td></tr><tr><td>Risque de ne pas agir</td><td>Conformité, sécurité ou revenus en jeu</td><td>20 %</td></tr><tr><td>État de préparation</td><td>Données de départ, un parrain et des experts en la matière disponibles dès maintenant</td><td>15 %</td></tr><tr><td>Effort (inversé)</td><td>Effort léger pour la formation : 5 = le plus léger</td><td>15 %</td></tr></tbody></table></div>
 
 <p>Le total pondéré donne une recommandation :</p>
 
@@ -99,10 +99,10 @@ sources:
 
 <ul class="pg-list"><li><strong>Demander un format plutôt qu’un problème.</strong> « Voulez-vous de l’apprentissage en ligne ou un atelier ? » invite à une solution avant que quiconque comprenne la cause. Posez toujours la question 1 d’abord.</li><li><strong>Accepter un KPI vague.</strong> « Mobilisation » ou « sensibilisation » ne se mesurent pas avant et après. Poussez doucement pour obtenir un chiffre que le service suit déjà.</li><li><strong>Sauter la valeur de départ.</strong> Une cible sans point de départ est une supposition. Si le chiffre n’existe pas encore, entendez-vous sur la façon de le recueillir avant le lancement.</li><li><strong>Faire un formulaire trop long.</strong> Neuf questions suffisent. Chaque champ de plus réduit les chances qu’un gestionnaire occupé le termine. Gardez le formulaire court et prévoyez un appel de suivi pour les détails.</li><li><strong>Recueillir des réponses que personne ne lit.</strong> Un formulaire de demande ne fonctionne que si les réponses mènent à une décision. Notez chaque demande de la même façon, et dites à la personne qui l’a faite ce qui se passe ensuite et quand.</li></ul>
 
-<p>Envie de l’essayer avec vos propres demandes ? Les questions ci-dessus sont aussi offertes sous forme de <a href="#templates-training-intake-form">modèle gratuit de formulaire de demande de formation</a>, avec la liste de vérification de triage et la grille de notation prêtes à l’emploi. Et si vous êtes curieux de savoir où va le temps de votre équipe avant même la réception des demandes, le <a href="#health-check">L&amp;D Operating Health Check</a> prend environ sept minutes.</p>
+<p>Envie de l’essayer avec vos propres demandes ? Les questions ci-dessus sont aussi offertes sous forme de <a href="#templates-training-intake-form">modèle gratuit de formulaire de demande de formation</a>, avec la liste de vérification de triage et la grille de notation prêtes à l’emploi. Et si vous êtes curieux de savoir où va le temps de votre équipe avant même la réception des demandes, le <a href="#health-check">Health Check des opérations de formation</a> prend environ sept minutes.</p>
 <h2 id="ti-curiosity">Une curiosité : la demande qui revient sans cesse</h2>
 
-<div class="lo-saros"><p>Dans <a href="#blog-what-is-learning-operations" style="color:#FF9A61">notre guide sur les opérations d’apprentissage</a>, nous avons raconté l’histoire du saros, le cycle d’environ 18 ans et 11 jours après lequel des éclipses semblables reviennent. Les astronomes babyloniens l’ont découvert en tenant des registres, pas en fixant le ciel plus fort.</p>
+<div class="lo-saros"><p>Dans <a href="#blog-what-is-learning-operations" style="color:#FF9A61">notre guide sur les opérations de formation</a>, nous avons raconté l’histoire du saros, le cycle d’environ 18 ans et 11 jours après lequel des éclipses semblables reviennent. Les astronomes babyloniens l’ont découvert en tenant des registres, pas en fixant le ciel plus fort.</p>
 
 <p>La réception des demandes fonctionne de la même façon. Une demande d’« atelier de gestion du temps » est une demande. La même demande venue de trois équipes en un an est un signal : peut-être que le problème est la charge de travail, la culture des réunions ou un outil sur lequel personne n’a été formé. Vous ne voyez cette tendance que si chaque demande est consignée sous la même forme.</p>
 

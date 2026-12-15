@@ -19,14 +19,14 @@ Traduza para soar **escrito por um falante nativo**, não como tradução litera
 - Respeite o tamanho: rótulos de botão, menu e abas devem ficar curtos (aproximadamente o tamanho do original).
 
 ## Nunca traduzir
-Saros · FLUX · ReFrame Learning · Intake Express · LMS · LXP · HRIS · SSO · SAML · SCIM · KPI · ROI · L&D (exceto em ES, que usa «capacitación») · AI quando for sigla de produto (veja glossário) ·
+Saros · FLUX · ReFrame Learning · Intake Express · LMS · LXP · HRIS · SSO · SAML · SCIM · KPI · ROI · L&D (exceto em ES, PT e FR: «capacitación», «T&D», «formation») · AI quando for sigla de produto (veja glossário) ·
 nomes de ferramentas de terceiros (Slack, Teams, Workday, SAP, HubSpot, Salesforce, Zoom etc.) · fontes e relatórios citados (ATD, TalentLMS, Training Magazine…).
 
 ## Glossário comum (use sempre os mesmos termos)
 | Inglês | ES (América Latina) | FR-CA |
 |---|---|---|
-| learning operations | operaciones de capacitación | opérations d’apprentissage |
-| L&D | capacitación (equipo / área de capacitación) | L&D |
+| learning operations | operaciones de capacitación | opérations de formation |
+| L&D | capacitación (equipo / área de capacitación) | formation (équipe de formation) |
 | training (corporativo) | capacitación | formation |
 | training request | solicitud de capacitación | demande de formation |
 | training intake | recepción de solicitudes de capacitación | réception des demandes de formation |
@@ -61,6 +61,7 @@ Decisão de 15/12/2026: o site em espanhol é para o público de capacitação d
 - Aspas: « » ou “ ” (consistente). Título em caixa de frase (só a primeira palavra e nomes próprios em maiúscula).
 
 ## FR-CA (francês canadense, Québec)
+- **L&D → formation**: «équipe de formation», «opérations de formation», «plateforme de formation», «responsable de la formation»; como sujeito, «l’équipe de formation». Não use «L&D» no texto em francês (exceto em nomes de fontes). Decisão de 15/12/2026.
 - Trate o leitor por **vous**. Use «courriel» (não «e-mail/mail»), «fin de semaine», «clavardage», «logiciel», «formation», «téléverser», «infonuagique» quando surgir.
 - Prefira os termos canadenses oficiais e evite anglicismos óbvios, **mas** mantenha os termos de produto da lista «Nunca traduzir».
 - Espaço fino/normal antes de « : », « ; », « ? », « ! » e « % » (use espaço insécable `&nbsp;` ou o caractere U+00A0), aspas « ».

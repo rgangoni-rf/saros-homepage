@@ -34,7 +34,7 @@ NOINDEX = {'sitemap', 'security', 'integrations'}
 HOME_TITLE = {'en':'Saros: the learning operations platform for L&D teams',
               'pt':'Saros: a plataforma de operações de T&D',
               'es':'Saros: la plataforma de operaciones de capacitación para equipos de capacitación',
-              'fr':'Saros : la plateforme d’opérations d’apprentissage pour les équipes de formation'}
+              'fr':'Saros : la plateforme d’opérations de formation'}
 HOME_DESC = {'en':'Saros is the learning operations platform for L&D: guided training intake, a project pipeline, AI content production and analytics tied to the KPI.',
              'pt':'A Saros é a plataforma de operações de T&D: entrada guiada de solicitações de treinamento, pipeline de projetos, produção de conteúdo com IA e analytics ligado ao KPI.',
              'es':'Saros es la plataforma de operaciones de capacitación: recepción guiada de solicitudes de capacitación, pipeline de proyectos, producción de contenidos con IA y analítica ligada al KPI.',
