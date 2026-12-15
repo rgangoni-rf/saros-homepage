@@ -89,11 +89,13 @@ Aqui a fonte continua sendo o inglês (as chaves são o texto em inglês). O val
 - Moeda: o site usa dólares; mantenha o valor e **escreva «US$»** (ex.: «$310,000» → «US$ 310.000»; «$250K» → «US$ 250 mil»; «$1.2M» → «US$ 1,2 milhão»), sem converter para reais.
 - Aspas: “ ” . Títulos em caixa de frase (só a primeira palavra e nomes próprios em maiúscula).
 - Tom: claro, direto, profissional; frases curtas; verbos de ação nos botões.
-- Glossário PT-BR (use sempre os mesmos termos; coerente com os nomes de tópicos do blog):
-  learning operations → operações de aprendizagem · L&D → L&D · training (corporativo) → treinamento · training request → solicitação de treinamento ·
+- Glossário PT-BR (linguagem do mercado de T&D no Brasil; use sempre os mesmos termos):
+  learning operations → operações de T&D (plataforma de operações de T&D; nunca «gestão da aprendizagem», que é LMS) · L&D → **T&D** (exceto em nomes de fontes, como «TalentLMS 2026 L&D Benchmark Report») ·
+  Saros é **feminino**: «a Saros», «da Saros», «na Saros», «a Saros foi criada» · training (corporativo) → treinamento · training request → solicitação de treinamento ·
   training intake → entrada de solicitações de treinamento · intake form → formulário de solicitação · project pipeline → pipeline de projetos ·
-  learner → pessoa aprendiz / aprendiz · role-based learning paths → trilhas de aprendizagem por função · stakeholders → partes interessadas ·
+  role (portal, acesso, permissões) → perfil · role-based learning paths → trilhas de aprendizagem por função · instructional designer → designer instrucional (DI) ·
+  the business → área de negócio (ou área solicitante) · owner → responsável · learner → pessoa aprendiz / aprendiz · stakeholders → partes interessadas ·
   dashboard → painel · onboarding → onboarding · backlog → backlog · workflow → fluxo de trabalho · content production → produção de conteúdo ·
   analytics → analytics (manter) / análises · pricing → preços · plans → planos · book a demo → agende uma demo · work email → e-mail corporativo ·
-  sign in → entrar · Free tools → Ferramentas gratuitas · Coming soon → Em breve · Health Check → Health Check (manter) + descritor traduzido.
+  sign in → fazer login · Free tools → Ferramentas gratuitas · Coming soon → Em breve · Health Check → Health Check (manter) + descritor: «Health Check operacional de T&D».
 - Marcadores internos já em português (`[confirmar: …]`, `[definir: …]`, `[inserir …]`, «Nota interna», «Nota para o time») e textos da fonte que já estão em português: devolva **idênticos**.

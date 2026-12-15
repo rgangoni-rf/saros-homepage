@@ -33,7 +33,7 @@ faq:
 
 <p>A IA torna essa escolha mais importante, não menos. Ela pode rascunhar um módulo em minutos, mas rascunha qualquer estrutura que receber. Se ninguém escolhe o modelo primeiro, o resultado lê bem e ensina pouco.</p>
 
-<p>Este guia compara 12 modelos: ReFrame Learning, o método proprietário por trás do Saros, e 11 modelos reconhecidos usados na aprendizagem corporativa. Para cada um, você vê para que serve, quando se encaixa e quando evitar.</p>
+<p>Este guia compara 12 modelos: ReFrame Learning, o método proprietário por trás da Saros, e 11 modelos reconhecidos usados na aprendizagem corporativa. Para cada um, você vê para que serve, quando se encaixa e quando evitar.</p>
 
 <h2 id="idm-glance">Os 12 modelos em um relance</h2>
 
@@ -42,7 +42,7 @@ faq:
 <h2 id="idm-each">Cada modelo em resumo</h2>
 
 <h3>ReFrame Learning</h3>
-<p>O método proprietário por trás do Saros. Foi criado para um único trabalho: desbloquear um gargalo específico de performance que os dados já mostraram, em quatro passos curtos. <strong>Use</strong> quando uma equipe vive falhando na mesma etapa de um processo. <strong>Evite</strong> quando o objetivo é um programa amplo do zero, ou quando ninguém ainda tem os dados: diagnostique primeiro.</p>
+<p>O método proprietário por trás da Saros. Foi criado para um único trabalho: desbloquear um gargalo específico de performance que os dados já mostraram, em quatro passos curtos. <strong>Use</strong> quando uma equipe vive falhando na mesma etapa de um processo. <strong>Evite</strong> quando o objetivo é um programa amplo do zero, ou quando ninguém ainda tem os dados: diagnostique primeiro.</p>
 
 <h3>9 Eventos de Instrução de Gagné</h3>
 <p>Nove passos em ordem fixa, de ganhar atenção a ajudar as pessoas a reter o que aprenderam. É a receita clássica por trás da maior parte do e-learning corporativo estruturado. <strong>Use</strong> para módulos com objetivo claro que vários instrutores precisam entregar da mesma forma. <strong>Evite</strong> para exploração aberta ou trabalho criativo, onde uma sequência fixa parece rígida.</p>
@@ -89,11 +89,11 @@ faq:
 
 <ul class="pg-list"><li><strong>Usar um único modelo para tudo.</strong> Uma equipe que só conhece Gagné transforma toda solicitação em um módulo de nove passos, até uma correção de dois minutos.</li><li><strong>Construir um programa completo para uma única etapa travada.</strong> Quando o problema é uma etapa, um curso longo a enterra.</li><li><strong>Tratar motivação como problema de conteúdo.</strong> Mais conteúdo não resolve baixo engajamento; uma lente de motivação como o ARCS resolve.</li><li><strong>Ensinar julgamento com slides.</strong> Decisões se aprendem decidindo. Sem cenários ou problemas, as pessoas sabem a regra e mesmo assim erram.</li><li><strong>Inverter sem trabalho prévio.</strong> Se quem aprende chega sem o conteúdo, a sessão ao vivo volta a ser uma palestra.</li><li><strong>Escolher depois de rascunhar.</strong> Escolher o modelo depois que o conteúdo já existe significa reorganizar tudo. Escolha primeiro, depois escreva.</li></ul>
 
-<h2 id="idm-saros">Como o Saros aplica o modelo antes de a IA escrever</h2>
+<h2 id="idm-saros">Como a Saros aplica o modelo antes de a IA escrever</h2>
 
-<p>No Saros, todo rascunho começa dentro de um projeto que já carrega o problema de negócio, o público e o KPI vindos da <a href="#templates-training-intake-form">entrada de solicitações</a>. O designer escolhe um dos 12 modelos, a IA propõe a estrutura, e só então rascunha o conteúdo nos seus formatos e na sua marca. Sua equipe revisa, versiona e aprova cada peça. <a href="#platform-content-production">Veja a produção de conteúdo com IA →</a></p>
+<p>Na Saros, todo rascunho começa dentro de um projeto que já carrega o problema de negócio, o público e o KPI vindos da <a href="#templates-training-intake-form">entrada de solicitações</a>. O designer escolhe um dos 12 modelos, a IA propõe a estrutura, e só então rascunha o conteúdo nos seus formatos e na sua marca. Sua equipe revisa, versiona e aprova cada peça. <a href="#platform-content-production">Veja a produção de conteúdo com IA →</a></p>
 
-<p>Novo no assunto de conduzir o L&amp;D como uma operação? Comece com <a href="#blog-what-is-learning-operations">O que são operações de aprendizagem?</a>, ou <a href="#demo">agende uma demonstração de 30 minutos</a> com uma das suas próprias solicitações.</p>
+<p>Novo no assunto de conduzir o T&amp;D como uma operação? Comece com <a href="#blog-what-is-learning-operations">O que são operações de T&D?</a>, ou <a href="#demo">agende uma demonstração de 30 minutos</a> com uma das suas próprias solicitações.</p>
 
 <h2 id="idm-refs">Referências</h2>
 

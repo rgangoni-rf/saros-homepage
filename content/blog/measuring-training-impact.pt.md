@@ -38,11 +38,11 @@ sources:
 
 <p>Um relatório de treinamento que diz "94% concluído" responde à pergunta errada. A liderança não pergunta quem terminou o curso. Ela pergunta o que mudou no negócio por causa dele.</p>
 
-<p>A maioria das equipes de L&amp;D sabe disso e ainda assim reporta conclusões, porque conclusão é o número que o LMS entrega de graça. Impacto exige uma decisão tomada bem antes: qual número do negócio o treinamento deve mover, e qual era esse número antes de qualquer pessoa começar.</p>
+<p>A maioria das equipes de T&amp;D sabe disso e ainda assim reporta conclusões, porque conclusão é o número que o LMS entrega de graça. Impacto exige uma decisão tomada bem antes: qual número do negócio o treinamento deve mover, e qual era esse número antes de qualquer pessoa começar.</p>
 
 <p>A lacuna é grande. Apenas 37% dos gestores de RH contam o impacto no negócio entre as formas de medir o sucesso do treinamento, segundo o <a href="https://www.talentlms.com/research/learning-development-report-2026" rel="noopener" target="_blank">TalentLMS 2026 L&amp;D Benchmark Report</a>. O resto para na presença, conclusão e notas de satisfação.</p>
 
-<p>Este guia mostra como fechar essa lacuna com um KPI de negócio por solicitação de treinamento: o que os modelos clássicos de avaliação acertam, onde eles travam na prática, e uma abordagem de quatro passos que qualquer equipe de L&amp;D pode começar na próxima solicitação.</p>
+<p>Este guia mostra como fechar essa lacuna com um KPI de negócio por solicitação de treinamento: o que os modelos clássicos de avaliação acertam, onde eles travam na prática, e uma abordagem de quatro passos que qualquer equipe de T&amp;D pode começar na próxima solicitação.</p>
 
 <h2 id="mti-models">Kirkpatrick e Phillips em resumo</h2>
 
@@ -58,7 +58,7 @@ sources:
 
 <p>Medir impacto é decidido, na maior parte, antes de o treinamento existir. Esses quatro passos cabem dentro de uma solicitação normal de treinamento e levam minutos, não meses.</p>
 
-<ol class="pg-list"><li><strong>Escolha um KPI de negócio antes de desenhar.</strong> Pergunte ao solicitante qual número vai se mover se o treinamento funcionar: tempo até a produtividade, taxa de erro, conversão, satisfação do cliente, incidentes de segurança. Um KPI vale mais que cinco. Se ninguém conseguir nomear um, a solicitação ainda não está pronta.</li><li><strong>Registre a linha de base.</strong> Anote o valor de hoje e o sistema ou relatório de onde ele vem, para que você possa buscar o mesmo número de novo mais tarde. Uma meta sem ponto de partida é um chute.</li><li><strong>Combine uma meta e uma data.</strong> "De 16 semanas para 10 semanas até o fim do T3" transforma um desejo em um compromisso que as duas partes podem conferir. Combine isso com o negócio, não dentro do L&amp;D.</li><li><strong>Compare após o lançamento, por grupo.</strong> Busque o mesmo KPI na mesma fonte e compare com a linha de base, por turma, região ou canal. Grupos que treinaram antes, ou que ainda não treinaram, dão um ponto de comparação justo sem precisar de um estudo formal.</li></ol>
+<ol class="pg-list"><li><strong>Escolha um KPI de negócio antes de desenhar.</strong> Pergunte ao solicitante qual número vai se mover se o treinamento funcionar: tempo até a produtividade, taxa de erro, conversão, satisfação do cliente, incidentes de segurança. Um KPI vale mais que cinco. Se ninguém conseguir nomear um, a solicitação ainda não está pronta.</li><li><strong>Registre a linha de base.</strong> Anote o valor de hoje e o sistema ou relatório de onde ele vem, para que você possa buscar o mesmo número de novo mais tarde. Uma meta sem ponto de partida é um chute.</li><li><strong>Combine uma meta e uma data.</strong> "De 16 semanas para 10 semanas até o fim do T3" transforma um desejo em um compromisso que as duas partes podem conferir. Combine isso com o negócio, não dentro do T&amp;D.</li><li><strong>Compare após o lançamento, por grupo.</strong> Busque o mesmo KPI na mesma fonte e compare com a linha de base, por turma, região ou canal. Grupos que treinaram antes, ou que ainda não treinaram, dão um ponto de comparação justo sem precisar de um estudo formal.</li></ol>
 
 <p class="lo-def"><strong>Exemplo (dados fictícios).</strong> Um contact center pede treinamento de onboarding. KPI: tempo até a produtividade. Linha de base: 16 semanas. Meta: 10 semanas até o T3. Depois de duas turmas, os agentes treinados chegam à produtividade em 11 semanas; agentes contratados antes do programa ainda levam 15. O relatório mostra o KPI que o negócio escolheu, não uma taxa de conclusão.</p>
 
@@ -68,13 +68,13 @@ sources:
 
 <ul class="pg-list"><li><strong>Escolher o KPI depois do treinamento.</strong> Qualquer número escolhido no final parece ter sido escolhido para se encaixar. Decida isso na solicitação.</li><li><strong>Medir cinco KPIs.</strong> Vários números diluem a história e convidam à escolha seletiva. Escolha um; mencione os outros só como contexto.</li><li><strong>Usar um KPI que ninguém é dono.</strong> Se o negócio ainda não acompanha esse número, você não vai conseguir buscá-lo de novo. Use um número de um relatório ou sistema já existente.</li><li><strong>Pular a linha de base.</strong> Sem o valor inicial, mesmo uma melhoria real não pode ser demonstrada.</li><li><strong>Reivindicar toda a mudança.</strong> Outras coisas também movem os números do negócio. Compare grupos treinados e ainda não treinados e diga o que mais mudou no período.</li><li><strong>Reportar uma vez e parar.</strong> Comportamento e resultados levam semanas para aparecer. Confira o KPI de novo após 30, 60 e 90 dias.</li></ul>
 
-<h2 id="mti-saros">Como o Saros faz isso: KPI na entrada, KPI na saída</h2>
+<h2 id="mti-saros">Como a Saros faz isso: KPI na entrada, KPI na saída</h2>
 
-<p>No Saros, o KPI é escolhido onde o trabalho começa. A área de negócio nomeia o problema, o público e o KPI no <a href="#templates-training-intake-form">formulário de solicitação de treinamento</a>, e a linha de base é registrada antes de o projeto começar.</p>
+<p>Na Saros, o KPI é escolhido onde o trabalho começa. A área de negócio nomeia o problema, o público e o KPI no <a href="#templates-training-intake-form">formulário de solicitação de treinamento</a>, e a linha de base é registrada antes de o projeto começar.</p>
 
-<p>Esse KPI então acompanha o projeto pelas sete etapas. O relatório de resultados mostra a métrica que o negócio pediu, ao lado de como o treinamento ocorreu, por turma, canal e região. Quando o KPI não se move, o Saros propõe um reforço. <a href="#platform-learning-analytics">Veja o learning analytics →</a></p>
+<p>Esse KPI então acompanha o projeto pelas sete etapas. O relatório de resultados mostra a métrica que o negócio pediu, ao lado de como o treinamento ocorreu, por turma, canal e região. Quando o KPI não se move, a Saros propõe um reforço. <a href="#platform-learning-analytics">Veja o learning analytics →</a></p>
 
-<p>Não sabe onde sua equipe está hoje? O <a href="#health-check">L&amp;D Operating Health Check</a> leva cerca de sete minutos, e sua quinta dimensão mede exatamente isso: se os resultados são reportados contra o negócio. Ou <a href="#demo">agende uma demonstração de 30 minutos</a> com uma de suas próprias solicitações. Novo no assunto? Comece com <a href="#blog-what-is-learning-operations">O que são operações de aprendizagem?</a></p>
+<p>Não sabe onde sua equipe está hoje? O <a href="#health-check">Health Check operacional de T&D</a> leva cerca de sete minutos, e sua quinta dimensão mede exatamente isso: se os resultados são reportados contra o negócio. Ou <a href="#demo">agende uma demonstração de 30 minutos</a> com uma de suas próprias solicitações. Novo no assunto? Comece com <a href="#blog-what-is-learning-operations">O que são operações de T&D?</a></p>
 
 <h2 id="mti-refs">Referências</h2>
 
