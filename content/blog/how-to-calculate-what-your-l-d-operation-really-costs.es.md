@@ -5,11 +5,11 @@ topic: Measuring training impact
 summary: Tu presupuesto muestra lo que compraste, no cuánto cuesta tu operación de capacitación.
 kind: Article
 read_time: 6
-author: The Saros team
+author: El equipo de Saros
 featured: true
 image: /uploads/blog/Captura de Tela 2026-12-14 às 14.52.46.png
 image_alt: ''
-draft: true
+draft: false
 faq: []
 sources: []
 advanced: null

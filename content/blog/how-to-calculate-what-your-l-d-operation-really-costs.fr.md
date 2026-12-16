@@ -5,11 +5,11 @@ topic: Measuring training impact
 summary: Votre budget montre ce que vous avez acheté, pas ce que coûte votre activité de formation.
 kind: Article
 read_time: 6
-author: The Saros team
+author: "L’équipe Saros"
 featured: true
 image: /uploads/blog/Captura de Tela 2026-12-14 às 14.52.46.png
 image_alt: ''
-draft: true
+draft: false
 faq: []
 sources: []
 advanced: null

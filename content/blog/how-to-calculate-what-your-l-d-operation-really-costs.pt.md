@@ -5,11 +5,11 @@ topic: Measuring training impact
 summary: Seu orçamento mostra o que você comprou, não quanto custa sua operação de T&D.
 kind: Article
 read_time: 6
-author: The Saros team
+author: A equipe da Saros
 featured: true
 image: /uploads/blog/Captura de Tela 2026-12-14 às 14.52.46.png
 image_alt: ''
-draft: true
+draft: false
 faq: []
 sources: []
 advanced: null
