@@ -272,7 +272,13 @@ function renderPage(tpl, lang, posts, catalog, available) {
   const T = STR[lang];
   const recent = posts.slice(0, MENU_MAX);
   const inLang = (p, html) => (p.lang === lang ? html : html);
+  // Ilustração do hero do blog: os 2 posts mais recentes, cada um com link direto para o artigo
+  const clip = (t, n) => (t.length <= n ? t : t.slice(0, n - 1).replace(/[\s,;:.\-–—]+\S*$/, '').trimEnd() + '…');
+  const heroRows = posts.slice(0, 2).map((p, i) => i === 0
+    ? `<a href="#blog-${p.slug}" style="cursor:pointer"><text x="42" y="196" font-size="24" fill="#FF5B00" style="font-weight:300">01</text><text x="88" y="186" font-size="14.5" fill="#fff" style="font-weight:600">${esc(clip(p.menuTitle, 38))}</text><text x="88" y="206" font-size="11" fill="#8a93a3">${esc(clip(p.summary, 46))}</text><rect x="88" y="220" width="282" height="3" rx="1.5" fill="rgba(255,255,255,.08)"/><rect x="88" y="220" width="180" height="3" rx="1.5" fill="#FF5B00"/></a>\n<line x1="42" x2="370" y1="244" y2="244" stroke="rgba(255,255,255,.08)"/>`
+    : `<a href="#blog-${p.slug}" style="cursor:pointer"><text x="42" y="284" font-size="24" fill="#5b6170" style="font-weight:300">02</text><text x="88" y="274" font-size="14.5" fill="#fff" style="font-weight:600">${esc(clip(p.menuTitle, 38))}</text><text x="88" y="294" font-size="11" fill="#8a93a3">${esc(clip(p.summary, 46))}</text></a>`).join('\n');
   const parts = {
+    '<!--@blog-hero-rows-->': heroRows,
     '<!--@blog-pages-->': posts.map((p) => renderArticle(p, STR[p.lang])).join(''),
     '<!--@blog-list-->': renderList(posts, T),
     '<!--@blog-menu-->': recent.map((p, i) => `<li><a class="mm-i" style="--k:${4 + i}" href="#blog-${p.slug}"><b>${esc(p.menuTitle)}</b><span>${esc(p.menuSubtitle)}</span></a></li>`).join(''),
